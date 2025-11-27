@@ -1,0 +1,22 @@
+Document,Date,Account,Amount,Currency,Description
+JE-001,2025-01-15,5000,15000.50,USD,Office supplies
+JE-002,2025-01-16,5100,25000.00,USD,Marketing expense
+JE-003,2025-01-20,5200,250000.00,USD,Large late adjustment
+JE-004,2025-01-22,5300,100000.00,USD,Round number entry
+JE-005,2025-01-25,5400,-5000.00,USD,Negative debit entry
+JE-006,2025-01-15,5000,15000.50,USD,Office supplies duplicate
+JE-007,2025-02-05,5100,22000.75,USD,Travel expense
+JE-008,2025-02-10,5200,18000.00,USD,Consulting fees
+JE-009,2025-02-15,5300,30000.25,USD,Equipment purchase
+JE-010,2025-02-28,5400,500000.00,USD,Month-end high value
+JE-011,2025-03-01,5000,12000.00,USD,Utility payment
+JE-012,2025-03-05,5100,28000.50,USD,Software license
+JE-013,2025-03-10,5200,35000.00,USD,Training expense
+JE-014,2025-03-15,5300,19000.75,USD,Maintenance
+JE-015,2025-03-20,5400,42000.00,USD,Insurance payment
+JE-016,2025-03-25,5000,16000.25,USD,Office rent
+JE-017,2025-03-28,5100,27000.00,USD,Month-end accrual
+JE-018,2025-04-01,5200,14000.50,USD,Regular expense
+JE-019,2025-04-06,5300,23000.00,USD,Weekend posting
+JE-020,2025-04-10,5400,250000.00,USD,Large round number
+
